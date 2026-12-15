@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.DXMTrader" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#F59E0B</item>
+        <item name="colorPrimaryVariant">#D97706</item>
+        <item name="colorOnPrimary">#0F172A</item>
+        <item name="android:statusBarColor">#0B1120</item>
+        <item name="android:navigationBarColor">#0B1120</item>
+    </style>
+</resources>
